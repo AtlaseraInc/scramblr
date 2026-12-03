@@ -13,6 +13,9 @@ const FEATURES = [
     { icon: '📦', label: '60 WORDS',       desc: 'Across Animals, Food, Nature, Places, Music and more' },
 ];
 
+/*
+
+ */
 function FeatureRow({ icon, label, desc, delay }) {
     const slideAnim = useRef(new Animated.Value(30)).current;
     const fadeAnim  = useRef(new Animated.Value(0)).current;
@@ -37,6 +40,9 @@ function FeatureRow({ icon, label, desc, delay }) {
     );
 }
 
+/*
+
+ */
 export default function AboutScreen() {
     const { dispatch } = useGame();
     const headerAnim  = useRef(new Animated.Value(0)).current;
@@ -110,6 +116,9 @@ export default function AboutScreen() {
     );
 }
 
+/*
+
+ */
 function ScoreRow({ label, value, color }) {
     return (
         <View style={styles.scoreRow}>
