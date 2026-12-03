@@ -10,6 +10,7 @@ import GameScreen    from './src/screens/GameScreen';
 import ResultScreen  from './src/screens/ResultScreen';
 import AboutScreen   from './src/screens/AboutScreen';
 
+//
 function Navigator() {
     const { state } = useGame();
     switch (state.screen) {
