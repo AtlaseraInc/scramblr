@@ -12,7 +12,7 @@
   "dependencies": {
     "@react-native/metro-config": "^0.86.0",
     "@types/react": "~19.2.14",
-    "expo": "^58.1.0",
+    "expo": "^58.1.1",
     "expo-status-bar": "~56.0.4",
     "react": "19.2.3",
     "react-dom": "^19.2.3",
