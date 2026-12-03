@@ -107,7 +107,7 @@ export default function AboutScreen() {
                 <Text style={styles.creditText}>
                     Built with React Native + Expo{'\n'}
                     Version 1.0.0{'\n\n'}
-                    Made by Atlasera Inc.
+                    © 2026 Atlasera, Inc. All rights reserved.
                 </Text>
 
                 <View style={{ height: 40 }} />
