@@ -1,3 +1,13 @@
+/**
+ * LetterTile.js
+ *
+ * This component represents a single letter tile in the game. It can be placed in an answer slot
+ * or remain in the pool of available tiles.
+ *
+ * Reads from: - COLORS, TILE_SIZE, TILE_COLORS from ../utils/Constants for styling and color management.
+ * Dispatches: - onPress callback when the tile is pressed, typically used to place the letter in an answer slot.
+ */
+
 import React, { useRef, useEffect } from 'react';
 import {
   Animated,
