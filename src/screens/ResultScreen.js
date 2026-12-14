@@ -55,6 +55,7 @@ export default function ResultScreen() {
   const slideAnim = useRef(new Animated.Value(40)).current;
   const rankGlow = useRef(new Animated.Value(0.5)).current;
 
+  // Trigger animations on mount
   useEffect(() => {
     Animated.sequence([
       Animated.parallel([
